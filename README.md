@@ -41,7 +41,7 @@ Second-year **Computer Engineering** student at the **University of Toronto**. I
 + 40+   Discord servers         -> one multi-tenant bot, verified by Discord, one live Supabase database
 + 35    CIBC CDRs + TSX         -> Canadian market coverage most trackers lack
 + 4     market data APIs       -> merged behind TTL caching and live FX normalization
-! 468   facial landmarks       -> tracked live in the browser, no server
+! 478   facial landmarks       -> tracked live in the browser, no server
 ! Top 10                       -> Hack Canada 2026 with Verity
 ```
 
@@ -89,7 +89,7 @@ Spring Boot backend over a custom Salesforce schema. Converts each section betwe
 <td width="50%" valign="top">
 
 ### 🧠 [Facet](https://github.com/AdwaitGadigone/Facet) · [live](https://chudjs.vercel.app)
-Fully client-side computer vision tool that tracks **468 facial landmarks** with MediaPipe, computes 5 geometry metrics (canthal tilt, FWHR, symmetry, golden ratio), and averages them over a 10-second window for a stable score. No backend.
+Fully client-side computer vision tool that tracks **478 facial landmarks** with MediaPipe, computes **23 geometry metrics**, and takes the median over a 10-second window for one stable overall score. Percentiles are calibrated on **1,397 photos** from a public research dataset. No backend.
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![MediaPipe](https://img.shields.io/badge/-MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
