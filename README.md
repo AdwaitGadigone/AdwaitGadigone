@@ -5,7 +5,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Developer+%40+Let's+Get+Together;Java+Spring+Boot+%2B+React+%2B+Salesforce;Built+Investo%3A+a+Discord+bot+on+20%2B+servers;Top+10+%40+Hack+Canada+2026;Looking+for+Summer+2027+SWE+internships)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Developer+%40+Let's+Get+Together;Java+Spring+Boot+%2B+React+%2B+Salesforce;Built+Investo%3A+a+Discord+bot+on+40%2B+servers;Top+10+%40+Hack+Canada+2026;Looking+for+Summer+2027+SWE+internships)](https://git.io/typing-svg)
 
 <a href="https://www.adwait.world"><img src="https://img.shields.io/badge/Portfolio-adwait.world-0b1220?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/adwaitgadigone"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1220?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/></a>
@@ -38,7 +38,7 @@ Second-year **Computer Engineering** student at the **University of Toronto**. I
 ```diff
 + 70+   Salesforce fields       -> restructured into 9 sections across React and Spring Boot
 + 5     admin-only REST endpoints -> Spring Boot over Salesforce, JSON to plain text for Long Text Area storage
-+ 20+   Discord servers         -> one multi-tenant bot, verified by Discord, one live Supabase database
++ 40+   Discord servers         -> one multi-tenant bot, verified by Discord, one live Supabase database
 + 35    CIBC CDRs + TSX         -> Canadian market coverage most trackers lack
 + 4     market data APIs       -> merged behind TTL caching and live FX normalization
 ! 468   facial landmarks       -> tracked live in the browser, no server
@@ -53,8 +53,8 @@ Second-year **Computer Engineering** student at the **University of Toronto**. I
 <tr>
 <td width="50%" valign="top">
 
-### 📈 [Investo](https://github.com/AdwaitGadigone/Investobot) · [live](https://investoweb.vercel.app)
-Multi-tenant market intelligence platform. A **Python/discord.py** bot and a **Next.js** site share **one live Supabase PostgreSQL** database, so a trade logged in Discord shows up on the website instantly. Native **TSX and CDR** coverage, a long/short portfolio engine over **4 market data APIs** with **TTL caching** and live **FX normalization**, **Gemini** analyst breakdowns behind a **token-bucket rate limiter**, and **Discord OAuth2** sign-in. Verified by Discord and running on 20+ servers.
+### 📈 [Investo](https://github.com/AdwaitGadigone/Investobot) · [live](https://tradeinvesto.xyz)
+Multi-tenant market intelligence platform. A **Python/discord.py** bot and a **Next.js** site share **one live Supabase PostgreSQL** database, so a trade logged in Discord shows up on the website instantly. Native **TSX and CDR** coverage, a long/short portfolio engine over **4 market data APIs** with **TTL caching** and live **FX normalization**, **Gemini** analyst breakdowns behind a **token-bucket rate limiter**, and **Discord OAuth2** sign-in. Verified by Discord and running on 40+ servers.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![discord.py](https://img.shields.io/badge/-discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
